@@ -9,7 +9,10 @@
 يحتاج أندرويد 8 أو أحدث.
 
 ### 🎬 شاهد التطبيق بالفيديو
-[شاهد الفيديو التعريفي](media/igtima-promo.mp4)
+
+
+https://github.com/user-attachments/assets/90c5f581-5fc5-4ca6-a4c0-1c95de54d8b6
+
 
 ### التثبيت
 1. نزّل الملف وافتحه.
