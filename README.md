@@ -8,6 +8,9 @@
 
 يحتاج أندرويد 8 أو أحدث.
 
+### 🎬 شاهد التطبيق بالفيديو
+[شاهد الفيديو التعريفي](media/igtima-promo.mp4)
+
 ### التثبيت
 1. نزّل الملف وافتحه.
 2. وافق على التثبيت من هذا المصدر. قد يظهر تحذير لأن التطبيق ليس من المتجر.
@@ -31,4 +34,4 @@
 
 ---
 
-**Igtima Alnokat** is a calm habit and task tracker in Arabic and English. No account, no ads, works offline. [Download the latest Android version](https://github.com/Abdulrhman-Al-Gazar/igtima-alnokat/releases/latest/download/IgtimaAlnokat.apk) (Android 8+).
+**Igtima Alnokat** is a calm habit and task tracker in Arabic and English. No account, no ads, works offline. [Download the latest Android version](https://github.com/Abdulrhman-Al-Gazar/igtima-alnokat/releases/latest/download/IgtimaAlnokat.apk) (Android 8+). [Watch the promo video](media/igtima-promo.mp4).
